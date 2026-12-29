@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv
+**/__pycache__
+*.db
+*.db-*
+gmail/credentials*.json
+gmail/*token*.json
+gmail/automatic_results.json
+gmail/processed_messages.json

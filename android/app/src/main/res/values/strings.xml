@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Multi Scam Detector</string>
+    <string name="accessibility_service_description">Automatically monitors web browser address bars to detect and alert you of phishing and scam websites in real-time.</string>
+</resources>

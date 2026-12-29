@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background rounded square with deep royal blue gradient -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M18,6h72c6.63,0 12,5.37 12,12v72c0,6.63 -5.37,12 -12,12h-72c-6.63,0 -12,-5.37 -12,-12v-72c0,-6.63 5.37,-12 12,-12z" />
+
+    <!-- Outer shield border with vibrant cyan/blue -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M54,18 L22,32 v26 c0,23.5 13.6,44.8 32,50 c18.4,-5.2 32,-26.5 32,-50 V32 L54,18 z" />
+
+    <!-- Inner shield body with dark navy fill -->
+    <path
+        android:fillColor="#0A192F"
+        android:pathData="M54,23 L26,35 v23 c0,20.8 11.9,39.6 28,44.2 c16.1,-4.6 28,-23.4 28,-44.2 V35 L54,23 z" />
+
+    <!-- Glowing Shield Core Accent (Sky Blue) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,28 L31,38 v20 c0,18.1 9.8,34.5 23,38.5 c13.2,-4 23,-20.4 23,-38.5 V38 L54,28 z" />
+
+    <!-- Inner Core Background -->
+    <path
+        android:fillColor="#0B132B"
+        android:pathData="M54,32 L34,41 v17 c0,15.6 8.5,29.7 20,33.2 c11.5,-3.5 20,-17.6 20,-33.2 V41 L54,32 z" />
+
+    <!-- Emerald Checkmark Badge of Safety -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M48.5,68.5 L37.2,57.2 l3.5,-3.5 l7.8,7.8 l18.3,-18.3 l3.5,3.5 z" />
+
+</vector>

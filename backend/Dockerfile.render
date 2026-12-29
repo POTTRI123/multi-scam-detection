@@ -1,0 +1,16 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Deploy the small JSON classifiers and the required Gmail runtime modules.
+COPY app/ ./app/
+COPY sms_model.json phishing_model.json ./
+COPY gmail/__init__.py gmail/gmail_auth.py gmail/gmail_service.py gmail/gmail_detector.py ./gmail/
+
+USER 10001
+EXPOSE 8000
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1 --limit-concurrency 20"]

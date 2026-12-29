@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: multi-scam-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile.render
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: PORT
+        value: "8000"
+      - key: DATABASE_URL
+        sync: false
+      - key: GMAIL_SESSION_ENCRYPTION_KEY
+        generateValue: true
+      - key: GMAIL_WEB_CLIENT_ID
+        sync: false
+      - key: GMAIL_WEB_CLIENT_SECRET
+        sync: false
